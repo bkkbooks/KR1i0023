@@ -1,0 +1,37 @@
+canonical_identifier: bkk:krp/KR1i0023/v1
+canonical_location: https://kanripo.org/bkk/KR1i0023/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 古今樂錄一卷
+  identifiers:
+    krp: KR1i0023
+  tags:
+    kr-categories: KR1i
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR1i0023.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR1i0023_001.yaml, hash: 'sha256:30c3772497ec1957976ee09f43eebb5d9f3632a5a01115805a880336cc0f3a47'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR1i0023_001.markers.yaml, hash: 'sha256:32e8f5d5fd8250f0b6739543ad781c3a0e3bccfdfe51e00c518804c458a47849'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR1i0023_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 3181
+  label: 古今樂錄一卷
+  type: section
+  level: 1
+hash: sha256:94901bc912b5c1bf20fb24426c5123fdce63cafa7826b8b1c39253f4d28c698d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
