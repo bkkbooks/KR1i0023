@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR1i0023_001.yaml, hash: 'sha256:30c3772497ec1957976ee09f43eebb5d9f3632a5a01115805a880336cc0f3a47'}
+  - {seq: 1, filename: KR1i0023_001.yaml, hash: 'sha256:c22a64e77c1e0d4b031d7c65c2e48448e2c2574efd89b70ce5d639be95f620d3'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR1i0023_001.markers.yaml, hash: 'sha256:32e8f5d5fd8250f0b6739543ad781c3a0e3bccfdfe51e00c518804c458a47849'}
+  - {seq: 1, role: markers, filename: assets/KR1i0023_001.markers.yaml, hash: 'sha256:a6f9a2ce735b8309738baba6592ad920f01ecea6cefb5449b46af24663f29a06'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,7 +31,4 @@ table_of_contents:
   label: 古今樂錄一卷
   type: section
   level: 1
-hash: sha256:94901bc912b5c1bf20fb24426c5123fdce63cafa7826b8b1c39253f4d28c698d
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:ce3072a228115db66736b397c933f8fd2656d27d92095faca884501f012f2d6d
