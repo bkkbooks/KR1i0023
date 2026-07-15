@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR1i0023/v1
 canonical_location: https://kanripo.org/bkk/KR1i0023/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 古今樂錄一卷
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR1i0023_001.yaml, hash: 'sha256:c22a64e77c1e0d4b031d7c65c2e48448e2c2574efd89b70ce5d639be95f620d3'}
+  - {seq: 1, filename: KR1i0023_001.yaml, hash: 'sha256:dbd8f3db9a9df1aefaa1da095a3b7d07fc02c7f35452bfc1e2575c4c10509149'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR1i0023_001.markers.yaml, hash: 'sha256:a6f9a2ce735b8309738baba6592ad920f01ecea6cefb5449b46af24663f29a06'}
+  - {seq: 1, role: markers, filename: assets/KR1i0023_001.markers.yaml, hash: 'sha256:f4e0e2c156ed661bcd3bacd839a4eb38fde3da2032ab7ce3832788c60740d700'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,4 +31,7 @@ table_of_contents:
   label: 古今樂錄一卷
   type: section
   level: 1
-hash: sha256:ce3072a228115db66736b397c933f8fd2656d27d92095faca884501f012f2d6d
+hash: sha256:cea624a68604e21575fa4ea6f034e48a2d5822628abc453705239948a8d1cadb
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
